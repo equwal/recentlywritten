@@ -219,7 +219,8 @@ awk -v postfile="$WORK/post-items.html" -v pagefile="$WORK/page-items.html" '
 # missing the item simply goes out without a pubDate. A post has only a
 # date, so its time is midnight; a podcast episode has an exact time.
 feed_date() {
-    LC_ALL=C date -u -d "$1" '+%a, %d %b %Y %H:%M:%S +0000' 2>/dev/null
+    # BusyBox date rejects ISO 8601 "T...Z"; both it and GNU take "YYYY-MM-DD HH:MM:SS".
+    LC_ALL=C date -u -d "$(printf '%s' "${1%Z}" | tr T ' ')" '+%a, %d %b %Y %H:%M:%S +0000' 2>/dev/null
 }
 
 # A feed reader shows the HTML away from the site, so links relative to it
