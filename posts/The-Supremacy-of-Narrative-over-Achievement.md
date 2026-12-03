@@ -48,7 +48,8 @@ For something to "count" as part of your narrative, it must be major, recent, or
 <tr style="font-family:var(--font-ui);font-size:.8rem;color:#666"><th></th><th style="padding:.2rem .6rem">apt</th><th style="padding:.2rem .6rem">true</th><th style="padding:.2rem .6rem">valid</th><th></th><th></th></tr>
 <tr style="border-top:1px solid #ddd"><td style="padding:.3rem .4rem">★</td><td style="text-align:center">✓</td><td style="text-align:center">✗</td><td style="text-align:center">✓</td><td style="padding:0 .6rem 0 .2rem">M</td><td>I started a successful online business</td></tr>
 <tr style="border-top:1px solid #ddd"><td></td><td style="text-align:center">✗</td><td style="text-align:center">✓</td><td style="text-align:center">✓</td><td style="padding:0 .6rem 0 .2rem">R</td><td>I work at a restaurant</td></tr>
-<tr style="border-top:1px solid #ddd;border-bottom:1px solid #ddd"><td></td><td style="text-align:center">✓</td><td style="text-align:center">✓</td><td style="text-align:center">✓</td><td style="padding:0 .6rem 0 .2rem">P</td><td>I have a blog &amp; 30 websites</td></tr>
+<tr style="border-top:1px solid #ddd"><td></td><td style="text-align:center">✓</td><td style="text-align:center">✓</td><td style="text-align:center">✓</td><td style="padding:0 .6rem 0 .2rem">P</td><td>I have a blog &amp; 30 websites</td></tr>
+<tr style="border-top:1px solid #ddd;border-bottom:1px solid #ddd"><td></td><td style="text-align:center">✓</td><td style="text-align:center">✓</td><td style="text-align:center">✓</td><td style="padding:0 .6rem 0 .2rem">R</td><td>I rode a bicycle across California, Virginia, Nevada multiple times</td></tr>
 </table>
 
 *Apt*: something that is face-saving to share. *True*: it is actually true (already). *Valid*: it counts. *M/R/P*: Major, Recent, Public. ★: a good goal to work toward.
