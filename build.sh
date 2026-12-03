@@ -47,6 +47,9 @@ cat > "$TEMPLATE" << 'TMPL'
   <meta property="og:url" content="$url$" />
   <meta property="og:image" content="https://recentlywritten.com/static/og.png" />
   <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="static/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" href="static/favicon.png" />
+  <link rel="apple-touch-icon" href="static/favicon.png" />
   <link rel="stylesheet" href="style.css" />
   <link rel="alternate" type="application/rss+xml" title="Recently Written" href="rss.xml" />
 $if(feed)$
