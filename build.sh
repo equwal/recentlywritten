@@ -45,7 +45,7 @@ cat > "$TEMPLATE" << 'TMPL'
   <meta property="og:site_name" content="Recently Written" />
   <meta property="og:title" content="$title$" />
   <meta property="og:url" content="$url$" />
-  <meta property="og:image" content="https://recentlywritten.com/static/og.png" />
+  <meta property="og:image" content="https://recentlywritten.com/static/og.png?v=2" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" href="static/favicon.ico" sizes="48x48" />
   <link rel="icon" type="image/png" href="static/favicon.png" />
